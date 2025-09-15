@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midias em HTML5</title>
+</head>
+<body>
+    <h1>Imagens dinâmica</h1>
+    <p>Tentar abrir esse site em varios dispositivos diferentes, ou apensas diminua a aba do seu navegador (google)</p>
+
+    <picture>
+        <source media="(max-width: 750px )" srcset="imagens/foto.p.png" type="image/png">
+        <source media="(max-width: 1050px )" srcset="imagens/foto.m.png" type="image/png"> 
+        <img src="Imagens/foto.g.png" alt="imagem grande">
+    </picture>
+    <p>Então agora você consegue ver as imagens dependendo do tamanho da sua tela da mesma forma</p>
+    <h1>Reproduzir áudios</h1>
+    <p>aprendendo a reproduzir uma musica</p>
+    <audio preload="metadata" controls>
+        <source src="audios/Final Soliloquy - Asher Fulero.mp3" type="audio/mp3">
+        <source src="audios/Final Soliloquy - Asher Fulero.mp3" type="audio/ogg">
+        <source src="audios/Final Soliloquy - Asher Fulero.mp3" type="audio/wav">
+
+    </audio>
+    <p>tenho q praticar um pouco esse audio</p>
+    
+</body>
+</html>

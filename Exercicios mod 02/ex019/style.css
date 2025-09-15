@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+/*
+   em HTML é id      = em CSS é #
+   em HTML é class   = em CSS é .
+*/
+body {
+    background-color: #db003380;
+    
+}
+h1{
+    background-color:#862D42 ;
+    
+}
+
+#principio { 
+    text-align: center;
+    background-color: #33222673;
+
+}
+
+.segundo{
+    color: white;
+}
